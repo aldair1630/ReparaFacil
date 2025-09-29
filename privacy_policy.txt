@@ -1,0 +1,36 @@
+Política de Privacidad para Repara Fácil
+
+Última actualización: [Fecha]
+
+Esta Política de Privacidad describe cómo recopilamos, usamos y protegemos la información personal de los usuarios de la aplicación móvil Repara Fácil ("la App").
+
+1. Información que recopilamos
+   - Información proporcionada por el usuario: nombre, correo electrónico para registro en foro.
+   - Información automática: datos de uso, dispositivo, ubicación aproximada.
+   - Información de pagos: a través de Google Play Billing para suscripciones.
+
+2. Cómo usamos la información
+   - Para proporcionar servicios: guías, foro, scripts.
+   - Para mejorar la app: análisis de uso.
+   - Para publicidad: mostrar anuncios relevantes con AdMob.
+   - Para soporte: responder consultas.
+
+3. Compartir información
+   - No vendemos datos personales.
+   - Compartimos con proveedores de servicios (Firebase, AdMob) bajo acuerdos de confidencialidad.
+   - Cumplimos con leyes aplicables.
+
+4. Seguridad
+   - Usamos medidas de seguridad estándar para proteger datos.
+   - Almacenamiento local con Room para contenido offline.
+
+5. Derechos del usuario
+   - Acceder, corregir o eliminar datos personales.
+   - Optar por no recibir comunicaciones.
+
+6. Cambios a esta política
+   - Notificaremos cambios significativos.
+
+Contacto: [Tu correo electrónico]
+
+Esta política se rige por las leyes de [País].

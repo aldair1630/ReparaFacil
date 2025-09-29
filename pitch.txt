@@ -1,0 +1,22 @@
+🚀 Repara Fácil – Guías Interactivas de Solución Técnica
+
+¿Problemas con tu PC, Linux, WSL2 o Android? ¡Repara Fácil es tu aliado definitivo!
+
+Descubre una app revolucionaria que te ofrece guías paso a paso para resolver problemas técnicos comunes. Desde actualizar drivers en Windows hasta configurar entornos en Linux, pasando por optimizaciones en Android – todo en un solo lugar.
+
+🔧 Características Principales:
+- Guías Interactivas: Sigue pasos detallados con capturas de pantalla y explicaciones claras.
+- Scripts Automatizados: Descarga scripts listos para automatizar instalaciones y configuraciones.
+- Foro Comunidad: Comparte experiencias y soluciones con otros usuarios, con moderación para mantener la calidad.
+- Modo Offline: Accede a contenido descargado sin conexión a internet.
+- Integración GitHub: Actualizaciones comunitarias directas desde repositorios.
+
+💰 Monetización Inteligente:
+- Freemium: Contenido básico gratuito, premium por suscripción mensual.
+- Anuncios Contextuales: No invasivos, relevantes a tus intereses técnicos.
+- Paquetes de Scripts: Compra scripts personalizados para necesidades específicas.
+- Donaciones: Apoya el proyecto con "Buy Me a Coffee".
+
+¡Únete a la comunidad de solucionadores técnicos! Descarga Repara Fácil hoy y di adiós a los problemas tecnológicos.
+
+Disponible en Google Play Store. ¡Gratis para empezar!

@@ -1,0 +1,23 @@
+Descripción corta para Play Store:
+"Guías interactivas para solucionar problemas técnicos en Windows, Linux, WSL2 y Android. Scripts automatizados, foro comunidad y modo offline."
+
+Descripción completa:
+¡Bienvenido a Repara Fácil, la app revolucionaria para resolver problemas técnicos!
+
+Características principales:
+- Guías paso a paso con capturas y comandos para Windows, Linux, WSL2 y Android.
+- Scripts descargables para automatizar instalaciones y configuraciones.
+- Foro comunidad integrado para compartir soluciones (con moderación).
+- Modo offline para acceder a contenido sin conexión.
+- Integración con GitHub para actualizaciones comunitarias.
+
+Monetización:
+- Acceso básico gratuito.
+- Contenido premium por suscripción mensual.
+- Anuncios contextuales no invasivos.
+- Venta de paquetes de scripts personalizados.
+- Donaciones vía Buy Me a Coffee.
+
+¡Únete a la comunidad de solucionadores técnicos y nunca más te quedes atascado!
+
+Descarga ahora y repara fácil.
