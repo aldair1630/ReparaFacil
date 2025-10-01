@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">ReparaFácil</string>
+    
+    <!-- Main Activity -->
+    <string name="welcome_title">¡Bienvenido a ReparaFácil!</string>
+    <string name="welcome_subtitle">Tu guía completa para reparaciones y mantenimiento</string>
+    
+    <!-- Navigation -->
+    <string name="guides">Guías</string>
+    <string name="scripts">Scripts</string>
+    <string name="forum">Foro</string>
+    <string name="github">GitHub</string>
+    <string name="offline">Offline</string>
+    <string name="premium">Premium</string>
+    <string name="help_quick">Ayuda rápida</string>
+    
+    <!-- Descriptions -->
+    <string name="guides_desc">Guías paso a paso para reparaciones</string>
+    <string name="scripts_desc">Scripts descargables para automatización</string>
+    <string name="forum_desc">Comunidad de usuarios y expertos</string>
+    <string name="github_desc">Integración con repositorios de GitHub</string>
+    <string name="offline_desc">Acceso sin conexión a internet</string>
+    <string name="premium_desc">Contenido exclusivo premium</string>
+    
+    <!-- Difficulty levels -->
+    <string name="difficulty_easy">Fácil</string>
+    <string name="difficulty_medium">Medio</string>
+    <string name="difficulty_hard">Difícil</string>
+    
+    <!-- Time estimates -->
+    <string name="time_minutes">%d min</string>
+    <string name="time_hours">%d h</string>
+    
+    <!-- Notification channel -->
+    <string name="default_notification_channel_id">general</string>
+    
+    <!-- Network and connectivity -->
+    <string name="network_error">Error de conexión. Verifica tu conexión a internet.</string>
+    <string name="offline_mode">Modo sin conexión activado</string>
+    <string name="sync_in_progress">Sincronizando datos...</string>
+    
+    <!-- Premium features -->
+    <string name="premium_required">Esta función requiere ReparaFácil Premium</string>
+    <string name="upgrade_to_premium">Actualizar a Premium</string>
+    <string name="premium_benefits">Acceso completo a guías avanzadas, sin anuncios y soporte prioritario</string>
+    
+    <!-- Ads -->
+    <string name="ad_loading">Cargando anuncio...</string>
+    <string name="ad_failed">Error al cargar anuncio</string>
+    
+    <!-- Cache and performance -->
+    <string name="cache_cleared">Caché limpiado exitosamente</string>
+    <string name="loading_more">Cargando más contenido...</string>
+    <string name="retry">Reintentar</string>
+    
+    <!-- Error messages -->
+    <string name="error_generic">Ha ocurrido un error inesperado</string>
+    <string name="error_network">Error de conexión</string>
+    <string name="error_loading">Error al cargar contenido</string>
+    
+    <!-- Success messages -->
+    <string name="success_saved">Guardado exitosamente</string>
+    <string name="success_updated">Actualizado exitosamente</string>
+    
+</resources>

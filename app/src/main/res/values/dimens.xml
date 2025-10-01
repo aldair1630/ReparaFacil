@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    
+    <!-- Text sizes - Accessibility compliant -->
+    <dimen name="text_size_caption">12sp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_body_large">16sp</dimen>
+    <dimen name="text_size_title">18sp</dimen>
+    <dimen name="text_size_title_large">22sp</dimen>
+    <dimen name="text_size_headline">24sp</dimen>
+    <dimen name="text_size_display">28sp</dimen>
+    
+    <!-- Touch targets - Minimum 48dp for accessibility -->
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    
+    <!-- Card and container dimensions -->
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    
+    <!-- App bar and toolbar -->
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="app_bar_elevation">4dp</dimen>
+    
+    <!-- List items -->
+    <dimen name="list_item_height">72dp</dimen>
+    <dimen name="list_item_padding">16dp</dimen>
+    <dimen name="list_item_icon_size">24dp</dimen>
+    <dimen name="list_item_avatar_size">40dp</dimen>
+    
+    <!-- Grid layout -->
+    <dimen name="grid_item_spacing">8dp</dimen>
+    <dimen name="grid_item_min_width">160dp</dimen>
+    
+    <!-- Bottom navigation -->
+    <dimen name="bottom_nav_height">56dp</dimen>
+    
+    <!-- Responsive breakpoints -->
+    <dimen name="content_max_width">600dp</dimen>
+    <dimen name="tablet_margin">32dp</dimen>
+    
+    <!-- Accessibility improvements -->
+    <dimen name="focus_border_width">2dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+    
+    <!-- Ad banner height -->
+    <dimen name="ad_banner_height">50dp</dimen>
+    
+    <!-- Loading indicators -->
+    <dimen name="progress_size">48dp</dimen>
+    <dimen name="progress_stroke_width">4dp</dimen>
+    
+</resources>
